@@ -17,6 +17,9 @@ import { HeaderNav } from './HeaderNav';
 import { HeaderTopnav } from './HeaderTopnav';
 import { PageAdvertisements } from './PageAdvertisements';
 
+const SPS_LOGO_URL =
+  'https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/Azjdp/ljBOPJ640HTWJ1Z6ZbIKbKikzc1iXcQ4D7It5Sn5.png';
+
 /** Opens the Salla search modal (the `<SallaSearch />` at the end of the header). */
 const openSearch = () => window.salla?.event?.dispatch('search::open');
 
@@ -253,7 +256,7 @@ export function Header({ navOpen: navOpenProp, onNavOpenChange }: HeaderProps = 
 
             <a className="site-header__brand" href={store?.url || '/'}>
               <Image
-                src={store?.logo}
+                src={SPS_LOGO_URL}
                 alt=""
                 priority
                 width={140}
