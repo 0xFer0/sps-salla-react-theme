@@ -4,6 +4,13 @@ import { visualizer } from 'rollup-plugin-visualizer';
 import path from 'path';
 
 export default defineConfig(async () => ({
+  server: {
+    allowedHosts: [
+      'demostore.salla.sa',
+      'dev-zdxwnyhrk0phdhbn',
+      'dev-zdxwnyhrk0phdhbn.demostore.salla.sa',
+    ],
+  },
   plugins: [
     // twilightReact() registers and configures the SSR runtime, so a theme
     // configures no server runtime of its own.
